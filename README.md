@@ -34,10 +34,5 @@ Stanford Class of 2028 | Software Engineer | AI/ML Enthusiast | Builder
 
 ---
 
-## 📈 GitHub Stats
-![Jacob's GitHub stats](https://github-readme-stats.vercel.app/api?username=jaacobbb&show_icons=true&theme=default)
-
----
-
 ## 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/yourprofile) • [Website/Portfolio](https://yourwebsite.com)
+[LinkedIn](https://www.linkedin.com/in/jacob-lee-761014306/)
