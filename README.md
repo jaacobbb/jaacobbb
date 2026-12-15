@@ -1,6 +1,6 @@
 # Hi, I'm Jacob
 
-Stanford Class of 2028 | Software Engineer | AI/ML Enthusiast | Builder
+Stanford Class of 2029 | Software Engineer | AI/ML Enthusiast | Builder
 
 ---
 
