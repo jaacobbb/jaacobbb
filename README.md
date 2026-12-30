@@ -16,9 +16,8 @@ Stanford CS and Aerospace. I build AI products and robotics research, and I ship
 
 ## Projects
 
-- **[Plotd](https://github.com/OWNER/plotd)**: texts students the 3 campus events they are most likely to enjoy. 300 users in 12 hours. Won Most Viral (Poke Track) at TreeHacks 2026. *(Python, MCP)*
-- **[DNHacks trust layer](https://github.com/OWNER/REPO)**: detects GPS spoofing for autonomous vehicles. I built the Fisher-information geometry track.
-- **[nil-valuation-engine](https://github.com/jaacobbb/nil-valuation-engine)**: values Stanford Football players for NIL deals against NFL free-agent contracts. *(Python, scikit-learn)*
+- **[Plotd](https://github.com/maxzfan/plotd)**: texts students the 3 campus events they are most likely to enjoy. 300 users in 12 hours. Won Most Viral (Poke Track) at TreeHacks 2026. *(Python, MCP)*
+- **[ARBITRAS](https://github.com/maxzfan/ARBITRAS)**: detects GPS spoofing for autonomous vehicles. Built at DNHacks. I built the Fisher-information geometry track.- **[nil-valuation-engine](https://github.com/jaacobbb/nil-valuation-engine)**: values Stanford Football players for NIL deals against NFL free-agent contracts. *(Python, scikit-learn)*
 - **[lebron-tracker](https://github.com/jaacobbb/lebron-tracker)**: always-on-top macOS widget that tracks running Claude Code sessions and alerts you when one finishes or needs input. *(Electron, JavaScript)*
 - **[kairos-video-review-agent](https://github.com/jaacobbb/kairos-video-review-agent)**: reviews UGC ad videos and gives creators feedback before they post. *(TypeScript)*
 - **[lebron-swarm](https://github.com/jaacobbb/lebron-swarm)**: simulates 100 basketball "minds" reacting to one headline and measures how the story changes. *(TypeScript)*
